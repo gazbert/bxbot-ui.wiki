@@ -2,5 +2,7 @@ Welcome to the bxbot-ui wiki!
 
 ![Dashboard](https://raw.githubusercontent.com/gazbert/bxbot-ui/8c957af056c20a5bc06e1d680a72f605ac726927/bxbot-dashboard.png)
 
-![Markets Config](https://raw.githubusercontent.com/gazbert/bxbot-ui/8c957af056c20a5bc06e1d680a72f605ac726927/bxbot-markets.png)
+![Exchange Adapter](https://raw.githubusercontent.com/gazbert/bxbot-ui/6ef1fad015052524aff1261c644e5f605a01e6ac/bxbot-exchange-adapter.png)
+
+![Markets](https://raw.githubusercontent.com/gazbert/bxbot-ui/8c957af056c20a5bc06e1d680a72f605ac726927/bxbot-markets.png)
 
